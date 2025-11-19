@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AvaloniaProject">
+    <option name="projectPerEditor">
+      <map>
+        <entry key="ListBoxMVVM/App.axaml" value="ListBoxMVVM/ListBoxMVVM.csproj" />
+        <entry key="ListBoxMVVM/Views/MainWindow.axaml" value="ListBoxMVVM/ListBoxMVVM.csproj" />
+        <entry key="ListBoxMVVM/Views/SummaryWindow.axaml" value="ListBoxMVVM/ListBoxMVVM.csproj" />
+      </map>
+    </option>
+  </component>
+</project>
